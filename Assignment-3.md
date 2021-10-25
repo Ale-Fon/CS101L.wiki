@@ -8,3 +8,7 @@ In the screenshot above I made a variable and called it playing, then I set that
 
 Now this is the second half of my code shown below.
 ![ss 2](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.50.20%20PM.png?raw=true)
+In this one, I did the same thing as for asking what the remainder of three was, but changed it to 5 instead and changed up the numbers in the if statements so if the input is greater than 4 or less than 0 then it prints out those statements. Then I did the same thing for 7 but I once again changed up the numbers. 
+
+finally this is the last half of my code shown below.
+![ss 3](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.50.32%20PM.png?raw=true)
