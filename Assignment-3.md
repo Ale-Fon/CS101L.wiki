@@ -8,7 +8,10 @@ In the screenshot above I made a variable and called it playing, then I set that
 
 Now this is the second half of my code shown below.
 ![ss 2](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.50.20%20PM.png?raw=true)
-In this one, I did the same thing as for asking what the remainder of three was, but changed it to 5 instead and changed up the numbers in the if statements so if the input is greater than 4 or less than 0 then it prints out those statements. Then I did the same thing for 7 but I once again changed up the numbers. 
+In this one, I did the same thing as for asking what the remainder of three was, but changed it to 5 instead and changed up the numbers in the if statements so if the input is greater than 4 or less than 0 then it prints out those statements. Then I did the same thing for 7 but I once again changed up the numbers. I then take the input from each variable and then made a for loop of the number between 1, 100. I than took the variable from each input and took that remainder to maker sure that the number is the same as the one they guessed.
 
 finally this is the last half of my code shown below.
 ![ss 3](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.50.32%20PM.png?raw=true)
+And finally I made a variable asking if they wanted to play again, and put if and elif statement for each condition such as if they put in Y or y then it will start the game over from the top. If they pressed N or n then it will stop the program completely.
+
+That is how I solved this problem!
