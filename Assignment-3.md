@@ -3,3 +3,8 @@ You’ll need to use many types of loops for this assignment.  Some may be neste
 
 First half of my code.
 ![screenshot 1](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.50.02%20PM.png?raw=true)
+In the screenshot above I made a variable and called it playing, then I set that to true. After that I made a while loop saying while playing is true to make the program start. Inside it I make another while loop and also make another variable setting that to true. so while the value is true, I put a if statement in it telling if the input is less than 0 to print out that statement and to repeat the code over until the user gives a number between 0 or 2.
+
+
+Now this is the second half of my code shown below.
+![ss 2](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.50.20%20PM.png?raw=true)
