@@ -15,3 +15,6 @@ finally this is the last half of my code shown below.
 And finally I made a variable asking if they wanted to play again, and put if and elif statement for each condition such as if they put in Y or y then it will start the game over from the top. If they pressed N or n then it will stop the program completely.
 
 That is how I solved this problem!
+
+Here is the output of the code
+![ss 4](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_3/screenshots/Screen%20Shot%202021-10-24%20at%202.51.11%20PM.png?raw=true)
