@@ -5,7 +5,7 @@ Problem:  We’re going to use the turtle module to draw on the screen a little.
 This is how I did it.
 
 This is first half of my code.
-![ss1](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_12/screenshots/Screen%20Shot%202021-12-06%20at%2010.48.03%20PM.png?raw=true)
+![ss1](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_12/screenshots/Screen%20Shot%202021-12-06%20at%2011.56.43%20PM.png?raw=true)
 Firstly, I imported turtle and made a class called point giving the argument of object. Inside I made an method called init with self, x, y, and color as its argument. Then I set the variables in it. Afterwards I make another method which draws the dot using the x,y and color and makes a little pad or paper which can be used to draw it. Then I make another function which actually draws it. Next I make a class calling it Box which inherits the methods in the class Point. Which Then I set the arguments inside the Init then make a super init which x1,y1, and color has it arguments. Then setting width, height to a self variable.
 
 Here is the second half of my code.
