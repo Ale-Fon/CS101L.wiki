@@ -10,9 +10,12 @@ Firstly, I imported turtle and made a class called point giving the argument of 
 
 Here is the second half of my code.
 ![ss2](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_12/screenshots/Screen%20Shot%202021-12-06%20at%2010.48.14%20PM.png?raw=true)
-Now I made a function calling it the draw action, having self as an argument. From there I make a for loop to turn in range of 2. Then I use turtle to go forward the width then right 90. then forward of the height. Here my code was unfinished but I tired to make another function called Box filled that inherits the points from the class box. Then I make a Init function after that is a super init. Then I make a draw action function to start the fill color and to begin it. Afterwards the draw action was already made from the box class so I just called it over, then I had the fill end after the draw was done.
+Now I made a function calling it the draw action, having self as an argument. From there I make a for loop to turn in range of 2. Then I use turtle to go forward the width then right 90. then forward of the height. Here my code was unfinished but I tired to make another function called Box filled that inherits the points from the class box. Then I make a Init function after that is a super init. Then I make a draw action function to start the fill color and to begin it. Afterwards the draw action was already made from the box class so I just called it over, then I had the fill end after the draw was done. Then I made a class called circle which takes the points from the class points, it would of done the same thing as the box class but it was unfinished.
 
 Here is the last half of my code.
 ![ss3](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_12/screenshots/Screen%20Shot%202021-12-06%20at%2010.48.33%20PM.png?raw=true)
-Again, here its unfinished but
+Again, here its unfinished but I made another class calling it circle filled that takes the points from circle, It was ment to do the same thing as the box filled but both were yet to be unfinished.
+
+Here how the output ended.
+![ss4](https://github.com/Ale-Fon/CS101L/blob/main/Assignment_12/screenshots/Screen%20Shot%202021-12-06%20at%2010.48.38%20PM.png?raw=true)
 
